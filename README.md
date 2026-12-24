@@ -6,3 +6,7 @@ This repository contains a draft data model for a campus ticketing application.
 - data/samples/: one synthetic sample document per MongoDB collection (Extended JSON).
 No database connection strings or credentials are included.
 The model assumes a verified campus venue, 1–5 ticket tiers per event and one ticket tier per order. Review these assumptions and the workload estimates with both team members before submission.
+## Business Rule
+
+Each order can contain a maximum of 2 tickets
+of the same ticket tier to reduce bulk purchases.
