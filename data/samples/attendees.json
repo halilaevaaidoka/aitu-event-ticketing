@@ -1,0 +1,8 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000003"
+  },
+  "name": "Dana Serikova",
+  "email": "dana.serikova@example.com",
+  "group": "SE-2501"
+}

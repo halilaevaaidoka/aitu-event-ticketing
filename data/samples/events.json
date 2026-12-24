@@ -1,0 +1,50 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000001"
+  },
+  "title": "AITU Robotics Expo",
+  "category": "lecture",
+  "startDate": {
+    "$date": "2027-01-20T10:00:00Z"
+  },
+  "status": "published",
+  "venueId": {
+    "$oid": "675000000000000000000002"
+  },
+  "venueName": "Main Hall",
+  "ticketTiers": [
+    {
+      "_id": {
+        "$oid": "675000000000000000000005"
+      },
+      "name": "Standard",
+      "price": {
+        "$numberDecimal": "2000.00"
+      },
+      "capacity": {
+        "$numberInt": "100"
+      },
+      "available": {
+        "$numberInt": "79"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675000000000000000000006"
+      },
+      "name": "Premium",
+      "price": {
+        "$numberDecimal": "3500.00"
+      },
+      "capacity": {
+        "$numberInt": "30"
+      },
+      "available": {
+        "$numberInt": "20"
+      }
+    }
+  ],
+  "availableTotal": {
+    "$numberInt": "99"
+  }
+}

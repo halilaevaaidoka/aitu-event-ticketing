@@ -1,0 +1,30 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000004"
+  },
+  "bookingRef": {
+    "$oid": "675000000000000000000007"
+  },
+  "eventId": {
+    "$oid": "675000000000000000000001"
+  },
+  "tierId": {
+    "$oid": "675000000000000000000005"
+  },
+  "attendeeId": {
+    "$oid": "675000000000000000000003"
+  },
+  "quantity": {
+    "$numberInt": "1"
+  },
+  "unitPrice": {
+    "$numberDecimal": "2000.00"
+  },
+  "totalPrice": {
+    "$numberDecimal": "2000.00"
+  },
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-12-24T10:00:00Z"
+  }
+}

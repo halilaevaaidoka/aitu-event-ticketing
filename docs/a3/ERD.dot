@@ -1,0 +1,15 @@
+digraph ERD {
+ graph [rankdir=TB, bgcolor="white", pad=0.15, nodesep=0.50, ranksep=0.65, fontname="DejaVu Sans", dpi=180];
+ node [shape=record,style="filled,rounded",fillcolor="#eef3f6",color="#48616e",fontname="DejaVu Sans",fontsize=13,margin="0.16,0.12"];
+ edge [fontname="DejaVu Sans",fontsize=11,color="#536b77",dir=none];
+ venue [label="{Venue|venue_id (PK)\lname, address, capacity\l}"];
+ event [label="{Event|event_id (PK)\ltitle, date, category\l}"];
+ tier [label="{Ticket Tier|tier_id (PK)\lname, price, availability\l}"];
+ attendee [label="{Attendee|attendee_id (PK)\lname, email, group\l}"];
+ orders [label="{Order|order_id (PK)\lquantity, price, status\l}"];
+ {rank=same; event; attendee}
+ venue -> event [label="1 : 0..N\l~30/year per venue"];
+ event -> tier [label="1 : 1..5\l~3 per event"];
+ attendee -> orders [label="1 : 0..N\l~4/year per attendee"];
+ tier -> orders [label="1 : 0..N\l~7/year per tier"];
+ }

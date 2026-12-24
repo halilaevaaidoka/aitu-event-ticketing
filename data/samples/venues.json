@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000002"
+  },
+  "name": "Main Hall",
+  "address": "Astana IT University, Block C1",
+  "capacity": {
+    "$numberInt": "250"
+  }
+}

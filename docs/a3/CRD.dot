@@ -1,0 +1,13 @@
+digraph CRD {
+ graph [rankdir=TB, bgcolor="white", pad=0.15, nodesep=0.5, ranksep=0.65, fontname="DejaVu Sans", dpi=180];
+ node [shape=record, style="filled,rounded", fillcolor="#eaf2f5", color="#48616e",fontname="DejaVu Sans",fontsize=13,margin="0.14,0.10"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#42667d"];
+ venues [label="{venues|_id, name, address, capacity}"];
+ events [label="{events|_id, title, category, startDate, status|venueId (ref), venueName (copy)|availableTotal (computed)|{ticketTiers [1..5] EMBEDDED|_id, name, price, capacity, available}}",fillcolor="#e0f2e8"];
+ attendees [label="{attendees|_id, name, email, group}"];
+ orders [label="{orders|_id, bookingRef, quantity, prices, status, createdAt|eventId + tierId (ref), attendeeId (ref)}"];
+ {rank=same; venues; attendees}
+ orders -> events [label="N : 1\leventId + tierId"];
+ orders -> attendees [label="N : 1\lattendeeId"];
+ events -> venues [label="N : 1\lvenueId"];
+ }
