@@ -1,0 +1,962 @@
+[
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ecd"
+    },
+    "name": "Aida Serikov",
+    "email": "student1@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ece"
+    },
+    "name": "Assiya Serikov",
+    "email": "student2@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ecf"
+    },
+    "name": "Dana Serikov",
+    "email": "student3@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed0"
+    },
+    "name": "Alina Serikov",
+    "email": "student4@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed1"
+    },
+    "name": "Aruzhan Serikov",
+    "email": "student5@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed2"
+    },
+    "name": "Dias Serikov",
+    "email": "student6@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed3"
+    },
+    "name": "Alikhan Serikov",
+    "email": "student7@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed4"
+    },
+    "name": "Arman Serikov",
+    "email": "student8@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed5"
+    },
+    "name": "Aida Omarov",
+    "email": "student9@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed6"
+    },
+    "name": "Assiya Omarov",
+    "email": "student10@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed7"
+    },
+    "name": "Dana Omarov",
+    "email": "student11@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed8"
+    },
+    "name": "Alina Omarov",
+    "email": "student12@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ed9"
+    },
+    "name": "Aruzhan Omarov",
+    "email": "student13@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eda"
+    },
+    "name": "Dias Omarov",
+    "email": "student14@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66edb"
+    },
+    "name": "Alikhan Omarov",
+    "email": "student15@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66edc"
+    },
+    "name": "Arman Omarov",
+    "email": "student16@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66edd"
+    },
+    "name": "Aida Akhmetov",
+    "email": "student17@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ede"
+    },
+    "name": "Assiya Akhmetov",
+    "email": "student18@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66edf"
+    },
+    "name": "Dana Akhmetov",
+    "email": "student19@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee0"
+    },
+    "name": "Alina Akhmetov",
+    "email": "student20@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee1"
+    },
+    "name": "Aruzhan Akhmetov",
+    "email": "student21@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee2"
+    },
+    "name": "Dias Akhmetov",
+    "email": "student22@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee3"
+    },
+    "name": "Alikhan Akhmetov",
+    "email": "student23@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee4"
+    },
+    "name": "Arman Akhmetov",
+    "email": "student24@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee5"
+    },
+    "name": "Aida Sultanov",
+    "email": "student25@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee6"
+    },
+    "name": "Assiya Sultanov",
+    "email": "student26@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee7"
+    },
+    "name": "Dana Sultanov",
+    "email": "student27@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee8"
+    },
+    "name": "Alina Sultanov",
+    "email": "student28@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ee9"
+    },
+    "name": "Aruzhan Sultanov",
+    "email": "student29@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eea"
+    },
+    "name": "Dias Sultanov",
+    "email": "student30@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eeb"
+    },
+    "name": "Alikhan Sultanov",
+    "email": "student31@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eec"
+    },
+    "name": "Arman Sultanov",
+    "email": "student32@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eed"
+    },
+    "name": "Aida Askarov",
+    "email": "student33@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eee"
+    },
+    "name": "Assiya Askarov",
+    "email": "student34@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eef"
+    },
+    "name": "Dana Askarov",
+    "email": "student35@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef0"
+    },
+    "name": "Alina Askarov",
+    "email": "student36@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef1"
+    },
+    "name": "Aruzhan Askarov",
+    "email": "student37@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef2"
+    },
+    "name": "Dias Askarov",
+    "email": "student38@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef3"
+    },
+    "name": "Alikhan Askarov",
+    "email": "student39@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef4"
+    },
+    "name": "Arman Askarov",
+    "email": "student40@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef5"
+    },
+    "name": "Aida Serikov",
+    "email": "student41@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef6"
+    },
+    "name": "Assiya Serikov",
+    "email": "student42@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef7"
+    },
+    "name": "Dana Serikov",
+    "email": "student43@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef8"
+    },
+    "name": "Alina Serikov",
+    "email": "student44@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ef9"
+    },
+    "name": "Aruzhan Serikov",
+    "email": "student45@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66efa"
+    },
+    "name": "Dias Serikov",
+    "email": "student46@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66efb"
+    },
+    "name": "Alikhan Serikov",
+    "email": "student47@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66efc"
+    },
+    "name": "Arman Serikov",
+    "email": "student48@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66efd"
+    },
+    "name": "Aida Omarov",
+    "email": "student49@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66efe"
+    },
+    "name": "Assiya Omarov",
+    "email": "student50@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eff"
+    },
+    "name": "Dana Omarov",
+    "email": "student51@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f00"
+    },
+    "name": "Alina Omarov",
+    "email": "student52@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f01"
+    },
+    "name": "Aruzhan Omarov",
+    "email": "student53@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f02"
+    },
+    "name": "Dias Omarov",
+    "email": "student54@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f03"
+    },
+    "name": "Alikhan Omarov",
+    "email": "student55@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f04"
+    },
+    "name": "Arman Omarov",
+    "email": "student56@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f05"
+    },
+    "name": "Aida Akhmetov",
+    "email": "student57@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f06"
+    },
+    "name": "Assiya Akhmetov",
+    "email": "student58@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f07"
+    },
+    "name": "Dana Akhmetov",
+    "email": "student59@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f08"
+    },
+    "name": "Alina Akhmetov",
+    "email": "student60@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f09"
+    },
+    "name": "Aruzhan Akhmetov",
+    "email": "student61@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0a"
+    },
+    "name": "Dias Akhmetov",
+    "email": "student62@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0b"
+    },
+    "name": "Alikhan Akhmetov",
+    "email": "student63@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0c"
+    },
+    "name": "Arman Akhmetov",
+    "email": "student64@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0d"
+    },
+    "name": "Aida Sultanov",
+    "email": "student65@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0e"
+    },
+    "name": "Assiya Sultanov",
+    "email": "student66@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f0f"
+    },
+    "name": "Dana Sultanov",
+    "email": "student67@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f10"
+    },
+    "name": "Alina Sultanov",
+    "email": "student68@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f11"
+    },
+    "name": "Aruzhan Sultanov",
+    "email": "student69@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f12"
+    },
+    "name": "Dias Sultanov",
+    "email": "student70@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f13"
+    },
+    "name": "Alikhan Sultanov",
+    "email": "student71@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f14"
+    },
+    "name": "Arman Sultanov",
+    "email": "student72@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f15"
+    },
+    "name": "Aida Askarov",
+    "email": "student73@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f16"
+    },
+    "name": "Assiya Askarov",
+    "email": "student74@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f17"
+    },
+    "name": "Dana Askarov",
+    "email": "student75@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f18"
+    },
+    "name": "Alina Askarov",
+    "email": "student76@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f19"
+    },
+    "name": "Aruzhan Askarov",
+    "email": "student77@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1a"
+    },
+    "name": "Dias Askarov",
+    "email": "student78@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1b"
+    },
+    "name": "Alikhan Askarov",
+    "email": "student79@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1c"
+    },
+    "name": "Arman Askarov",
+    "email": "student80@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1d"
+    },
+    "name": "Aida Serikov",
+    "email": "student81@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1e"
+    },
+    "name": "Assiya Serikov",
+    "email": "student82@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f1f"
+    },
+    "name": "Dana Serikov",
+    "email": "student83@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f20"
+    },
+    "name": "Alina Serikov",
+    "email": "student84@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f21"
+    },
+    "name": "Aruzhan Serikov",
+    "email": "student85@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f22"
+    },
+    "name": "Dias Serikov",
+    "email": "student86@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f23"
+    },
+    "name": "Alikhan Serikov",
+    "email": "student87@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f24"
+    },
+    "name": "Arman Serikov",
+    "email": "student88@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f25"
+    },
+    "name": "Aida Omarov",
+    "email": "student89@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f26"
+    },
+    "name": "Assiya Omarov",
+    "email": "student90@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f27"
+    },
+    "name": "Dana Omarov",
+    "email": "student91@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f28"
+    },
+    "name": "Alina Omarov",
+    "email": "student92@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f29"
+    },
+    "name": "Aruzhan Omarov",
+    "email": "student93@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2a"
+    },
+    "name": "Dias Omarov",
+    "email": "student94@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2b"
+    },
+    "name": "Alikhan Omarov",
+    "email": "student95@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2c"
+    },
+    "name": "Arman Omarov",
+    "email": "student96@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2d"
+    },
+    "name": "Aida Akhmetov",
+    "email": "student97@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2e"
+    },
+    "name": "Assiya Akhmetov",
+    "email": "student98@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f2f"
+    },
+    "name": "Dana Akhmetov",
+    "email": "student99@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f30"
+    },
+    "name": "Alina Akhmetov",
+    "email": "student100@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f31"
+    },
+    "name": "Aruzhan Akhmetov",
+    "email": "student101@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f32"
+    },
+    "name": "Dias Akhmetov",
+    "email": "student102@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f33"
+    },
+    "name": "Alikhan Akhmetov",
+    "email": "student103@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f34"
+    },
+    "name": "Arman Akhmetov",
+    "email": "student104@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f35"
+    },
+    "name": "Aida Sultanov",
+    "email": "student105@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f36"
+    },
+    "name": "Assiya Sultanov",
+    "email": "student106@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f37"
+    },
+    "name": "Dana Sultanov",
+    "email": "student107@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f38"
+    },
+    "name": "Alina Sultanov",
+    "email": "student108@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f39"
+    },
+    "name": "Aruzhan Sultanov",
+    "email": "student109@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3a"
+    },
+    "name": "Dias Sultanov",
+    "email": "student110@example.com",
+    "group": "SE-2510"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3b"
+    },
+    "name": "Alikhan Sultanov",
+    "email": "student111@example.com",
+    "group": "SE-2501"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3c"
+    },
+    "name": "Arman Sultanov",
+    "email": "student112@example.com",
+    "group": "SE-2502"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3d"
+    },
+    "name": "Aida Askarov",
+    "email": "student113@example.com",
+    "group": "SE-2503"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3e"
+    },
+    "name": "Assiya Askarov",
+    "email": "student114@example.com",
+    "group": "SE-2504"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f3f"
+    },
+    "name": "Dana Askarov",
+    "email": "student115@example.com",
+    "group": "SE-2505"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f40"
+    },
+    "name": "Alina Askarov",
+    "email": "student116@example.com",
+    "group": "SE-2506"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f41"
+    },
+    "name": "Aruzhan Askarov",
+    "email": "student117@example.com",
+    "group": "SE-2507"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f42"
+    },
+    "name": "Dias Askarov",
+    "email": "student118@example.com",
+    "group": "SE-2508"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f43"
+    },
+    "name": "Alikhan Askarov",
+    "email": "student119@example.com",
+    "group": "SE-2509"
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f44"
+    },
+    "name": "Arman Askarov",
+    "email": "student120@example.com",
+    "group": "SE-2510"
+  }
+]

@@ -1,0 +1,1202 @@
+[
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f45"
+    },
+    "title": "Robotics Conference 1",
+    "category": "lecture",
+    "startDate": {
+      "$date": "2027-01-05T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec3"
+    },
+    "venueName": "AITU Hall 1",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f46"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "90"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f47"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "110"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f48"
+    },
+    "title": "AI Workshop 2",
+    "category": "workshop",
+    "startDate": {
+      "$date": "2027-01-10T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec4"
+    },
+    "venueName": "AITU Hall 2",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f49"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "90"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f4a"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "110"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f4b"
+    },
+    "title": "Music Festival 3",
+    "category": "concert",
+    "startDate": {
+      "$date": "2027-01-15T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec5"
+    },
+    "venueName": "AITU Hall 3",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f4c"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "90"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f4d"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "110"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f4e"
+    },
+    "title": "Coding Hackathon 4",
+    "category": "hackathon",
+    "startDate": {
+      "$date": "2027-01-20T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec6"
+    },
+    "venueName": "AITU Hall 4",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f4f"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "90"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f50"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "110"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f51"
+    },
+    "title": "Sports Tournament 5",
+    "category": "sport",
+    "startDate": {
+      "$date": "2027-01-25T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec7"
+    },
+    "venueName": "AITU Hall 5",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f52"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "90"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f53"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "110"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f54"
+    },
+    "title": "Robotics Conference 6",
+    "category": "lecture",
+    "startDate": {
+      "$date": "2027-01-30T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec8"
+    },
+    "venueName": "AITU Hall 6",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f55"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f56"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f57"
+    },
+    "title": "AI Workshop 7",
+    "category": "workshop",
+    "startDate": {
+      "$date": "2027-02-04T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec9"
+    },
+    "venueName": "AITU Hall 7",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f58"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f59"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f5a"
+    },
+    "title": "Music Festival 8",
+    "category": "concert",
+    "startDate": {
+      "$date": "2027-02-09T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66eca"
+    },
+    "venueName": "AITU Hall 8",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f5b"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f5c"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f5d"
+    },
+    "title": "Coding Hackathon 9",
+    "category": "hackathon",
+    "startDate": {
+      "$date": "2027-02-14T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ecb"
+    },
+    "venueName": "AITU Hall 9",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f5e"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f5f"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f60"
+    },
+    "title": "Sports Tournament 10",
+    "category": "sport",
+    "startDate": {
+      "$date": "2027-02-19T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ecc"
+    },
+    "venueName": "AITU Hall 10",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f61"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f62"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f63"
+    },
+    "title": "Robotics Conference 11",
+    "category": "lecture",
+    "startDate": {
+      "$date": "2027-02-24T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec3"
+    },
+    "venueName": "AITU Hall 1",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f64"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f65"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f66"
+    },
+    "title": "AI Workshop 12",
+    "category": "workshop",
+    "startDate": {
+      "$date": "2027-03-01T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec4"
+    },
+    "venueName": "AITU Hall 2",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f67"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f68"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f69"
+    },
+    "title": "Music Festival 13",
+    "category": "concert",
+    "startDate": {
+      "$date": "2027-03-06T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec5"
+    },
+    "venueName": "AITU Hall 3",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f6a"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f6b"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f6c"
+    },
+    "title": "Coding Hackathon 14",
+    "category": "hackathon",
+    "startDate": {
+      "$date": "2027-03-11T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec6"
+    },
+    "venueName": "AITU Hall 4",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f6d"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f6e"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f6f"
+    },
+    "title": "Sports Tournament 15",
+    "category": "sport",
+    "startDate": {
+      "$date": "2027-03-16T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec7"
+    },
+    "venueName": "AITU Hall 5",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f70"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f71"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f72"
+    },
+    "title": "Robotics Conference 16",
+    "category": "lecture",
+    "startDate": {
+      "$date": "2027-03-21T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec8"
+    },
+    "venueName": "AITU Hall 6",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f73"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f74"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f75"
+    },
+    "title": "AI Workshop 17",
+    "category": "workshop",
+    "startDate": {
+      "$date": "2027-03-26T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec9"
+    },
+    "venueName": "AITU Hall 7",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f76"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f77"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f78"
+    },
+    "title": "Music Festival 18",
+    "category": "concert",
+    "startDate": {
+      "$date": "2027-03-31T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66eca"
+    },
+    "venueName": "AITU Hall 8",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f79"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f7a"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f7b"
+    },
+    "title": "Coding Hackathon 19",
+    "category": "hackathon",
+    "startDate": {
+      "$date": "2027-04-05T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ecb"
+    },
+    "venueName": "AITU Hall 9",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f7c"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f7d"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f7e"
+    },
+    "title": "Sports Tournament 20",
+    "category": "sport",
+    "startDate": {
+      "$date": "2027-04-10T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ecc"
+    },
+    "venueName": "AITU Hall 10",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f7f"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f80"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f81"
+    },
+    "title": "Robotics Conference 21",
+    "category": "lecture",
+    "startDate": {
+      "$date": "2027-04-15T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec3"
+    },
+    "venueName": "AITU Hall 1",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f82"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f83"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "26"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "124"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f84"
+    },
+    "title": "AI Workshop 22",
+    "category": "workshop",
+    "startDate": {
+      "$date": "2027-04-20T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec4"
+    },
+    "venueName": "AITU Hall 2",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f85"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f86"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f87"
+    },
+    "title": "Music Festival 23",
+    "category": "concert",
+    "startDate": {
+      "$date": "2027-04-25T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec5"
+    },
+    "venueName": "AITU Hall 3",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f88"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "97"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f89"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "125"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66f8a"
+    },
+    "title": "Coding Hackathon 24",
+    "category": "hackathon",
+    "startDate": {
+      "$date": "2027-04-30T10:00:00.000Z"
+    },
+    "status": "published",
+    "venueId": {
+      "$oid": "6b351a43ee1e7c4059b66ec6"
+    },
+    "venueName": "AITU Hall 4",
+    "ticketTiers": [
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f8b"
+        },
+        "name": "Standard",
+        "price": {
+          "$numberDecimal": "2000.00"
+        },
+        "capacity": {
+          "$numberInt": "100"
+        },
+        "available": {
+          "$numberInt": "98"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b351a43ee1e7c4059b66f8c"
+        },
+        "name": "Premium",
+        "price": {
+          "$numberDecimal": "3500.00"
+        },
+        "capacity": {
+          "$numberInt": "30"
+        },
+        "available": {
+          "$numberInt": "28"
+        }
+      }
+    ],
+    "availableTotal": {
+      "$numberInt": "126"
+    }
+  }
+]

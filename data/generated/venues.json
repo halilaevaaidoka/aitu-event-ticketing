@@ -1,0 +1,102 @@
+[
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec3"
+    },
+    "name": "AITU Hall 1",
+    "address": "Astana IT University, Room 101",
+    "capacity": {
+      "$numberInt": "150"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec4"
+    },
+    "name": "AITU Hall 2",
+    "address": "Astana IT University, Room 102",
+    "capacity": {
+      "$numberInt": "160"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec5"
+    },
+    "name": "AITU Hall 3",
+    "address": "Astana IT University, Room 103",
+    "capacity": {
+      "$numberInt": "170"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec6"
+    },
+    "name": "AITU Hall 4",
+    "address": "Astana IT University, Room 104",
+    "capacity": {
+      "$numberInt": "180"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec7"
+    },
+    "name": "AITU Hall 5",
+    "address": "Astana IT University, Room 105",
+    "capacity": {
+      "$numberInt": "190"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec8"
+    },
+    "name": "AITU Hall 6",
+    "address": "Astana IT University, Room 106",
+    "capacity": {
+      "$numberInt": "200"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ec9"
+    },
+    "name": "AITU Hall 7",
+    "address": "Astana IT University, Room 107",
+    "capacity": {
+      "$numberInt": "210"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66eca"
+    },
+    "name": "AITU Hall 8",
+    "address": "Astana IT University, Room 108",
+    "capacity": {
+      "$numberInt": "220"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ecb"
+    },
+    "name": "AITU Hall 9",
+    "address": "Astana IT University, Room 109",
+    "capacity": {
+      "$numberInt": "230"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b351a43ee1e7c4059b66ecc"
+    },
+    "name": "AITU Hall 10",
+    "address": "Astana IT University, Room 110",
+    "capacity": {
+      "$numberInt": "240"
+    }
+  }
+]
